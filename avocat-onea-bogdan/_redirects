@@ -1,0 +1,28 @@
+# Redirecturi 301 pentru URL-urile vechi (WordPress) → structura nouă.
+# Format Netlify. Pentru Apache folosiți .htaccess din același folder.
+
+/avocat-penal-baia-mare/               /servicii/drept-penal.html              301
+/drept-penal/                          /servicii/drept-penal.html              301
+/avocat-baia-mare-accidente/           /servicii/accidente-rutiere.html        301
+/accidente-rutiere/                    /servicii/accidente-rutiere.html        301
+/avocat-drept-civil/                   /servicii/drept-civil.html              301
+/drept-civil/                          /servicii/drept-civil.html              301
+/avocat-baia-mare-divort/              /servicii/dreptul-familiei.html         301
+/avocat-dreptul-familiei-baia-mare/    /servicii/dreptul-familiei.html         301
+/dreptul-familiei-2/                   /servicii/dreptul-familiei.html         301
+/avocat-succesiune-baia-mare/          /servicii/succesiuni.html               301
+/executare-silita/                     /servicii/executare-silita.html         301
+/drept-contraventional/                /servicii/drept-contraventional.html    301
+/recuperari-creante/                   /servicii/recuperari-creante.html       301
+/recuperare-daune-morale/              /servicii/daune-morale.html             301
+/evacuare-avocat-baia-mare/            /servicii/evacuare.html                 301
+
+/servicii-juridice-avocat-baia-mare/   /#practica                              301
+/contact-avocat-baia-mare/             /#contact                               301
+/contact/                              /#contact                               301
+
+# Articolele de blog — provizoriu către aria de practică cea mai apropiată.
+# Dacă reintroduceți blogul, înlocuiți aceste două linii.
+/legea-57-2026-modificari-divort-cod-civil/  /servicii/dreptul-familiei.html   301
+/mostenirea-legala-mostenirea-testamentara/  /servicii/succesiuni.html         301
+/blog-avocat-baia-mare/                      /                                 301
